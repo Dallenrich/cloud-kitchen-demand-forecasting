@@ -57,6 +57,8 @@ def build_calendar(start, end, rng):
     return cal
 
 
+
+
 def build_weather(days, cities, rng):
     frames = []
     months = days.month.values
